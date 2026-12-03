@@ -42,3 +42,7 @@ Cycle L had been evaluated in earlier exploratory analyses of these data. In thi
 ## Citation
 
 Manuscript under review. Citation details will be added on publication.
+
+## License
+
+MIT License (see `LICENSE`). The NHANES source data are public-use data from CDC/NCHS.
