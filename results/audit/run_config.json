@@ -1,0 +1,42 @@
+{
+  "OUT_DIR": "/kaggle/working/NHANES42_RUN",
+  "SMOKE": false,
+  "DEVICE": "auto",
+  "N_JOBS": 4,
+  "MAX_HOURS": 10.5,
+  "SEED": 42,
+  "SPLIT_SEED": 42,
+  "TUNE_SEED": 42,
+  "TUNE_CV_SEED": 1042,
+  "EXTRA_SEEDS": [
+    123,
+    2024
+  ],
+  "CV_FOLDS": 5,
+  "OUTER_FOLDS": 5,
+  "TRIALS": {
+    "LGBM": 20,
+    "XGB": 20,
+    "RF": 20,
+    "GBM": 20,
+    "SVM": 20,
+    "FT": 20,
+    "LR_unweighted": 20,
+    "LR_balanced": 20
+  },
+  "TEMPORAL_TRIALS": 8,
+  "NESTED_MODE": "light",
+  "FT_EPOCHS_TUNE": 30,
+  "FT_PATIENCE_TUNE": 6,
+  "FT_EPOCHS_FINAL": 100,
+  "FT_PATIENCE_FINAL": 15,
+  "MICE_M": 5,
+  "PERM_REPEATS": 5,
+  "N_BOOT": 1000,
+  "N_BOOT_CAL": 300,
+  "N_SURVEY_REP": 1000,
+  "LATENCY_REPEATS": 10,
+  "DXONLY_RETUNE": false,
+  "DATA_SHA": "4aebd34c13c0c83e0d45d6b3afde5f2295e46fd1b5a767b0c8a7fdcc211c047a",
+  "CODE_SHA": "2ccbf3ee37c015409fe61aa6d4020a5757396b91c82bb19bd682bc4cabe56ecf"
+}

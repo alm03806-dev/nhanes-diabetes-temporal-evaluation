@@ -1,0 +1,3 @@
+population,dev_n,dev_events,design_matrix_parameters,riley_min_n_shrinkage_0.9_logistic_reference,L_n,L_events,L_auc_ci_width,L_OE,L_OE_ci_width,caveat
+FULL,17423,2144,71,7743,5965,721,0.02156355508745933,0.8560894570539196,0.11727425876486867,"regression-based criterion; not a sufficiency proof for tree, SVM or neural models; clustering ignored"
+SCREENED,14182,368,71,19555,4888,107,0.06236560386211343,0.9314305335702998,0.3511375686787072,"regression-based criterion; not a sufficiency proof for tree, SVM or neural models; clustering ignored"

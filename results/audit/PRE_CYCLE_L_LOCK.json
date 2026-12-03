@@ -1,0 +1,265 @@
+{
+  "locked_utc": "2026-12-01T13:41:48Z",
+  "bundles": {
+    "main_FULL": {
+      "file_sha256": "5630e39d933f470ae9bbf1cd39e130c2865de3965a20b594472d00275874ab83",
+      "thresholds_sha256": "58c73e03c0db47490361d2f09cdfc2d973898bac398030e38ead717a05740f9b"
+    },
+    "main_SCREENED": {
+      "file_sha256": "fd43adc903b6ff9e22e58e8981f9d74073646991bf82aa9d8fc8dab1df8ed42f",
+      "thresholds_sha256": "0a9db258aee85359fb7bd45b7eadb18481e6b79051efa0aec9d35581d8ea19e4"
+    },
+    "abl_FULL_demographics": {
+      "file_sha256": "890d0edc864092c827d316b5934a38b9f3f3bc789d3f142ceb8edebc1ad8d62c",
+      "thresholds_sha256": "5c7a161eba2f9501f5753ed9efec1d0d206839c4951975a8153a42f1b76c9144"
+    },
+    "abl_FULL_anthropometry": {
+      "file_sha256": "de2259c511f5b12b2bc2167810f784844e65e78786998aeec153998dd6d50933",
+      "thresholds_sha256": "b2c1ad2d7d1578a24db765c6f0157b886b1d1ea4c9a9751b2a05d066ff9f0fe1"
+    },
+    "abl_FULL_blood_pressure": {
+      "file_sha256": "6a69e5d1516944ea89204294ff1ec99fbd784a1451a56ca68ba9c833e9de0287",
+      "thresholds_sha256": "c4c6ddd54a1e711b6c8bcf3dbcb0aec27b9587d8fdf4257bbbafe78dae01961a"
+    },
+    "abl_FULL_lipids": {
+      "file_sha256": "0a554b0f3ca5eb077b13fb60b65cacc6715638a1fb0da222a02c990699d35b6d",
+      "thresholds_sha256": "4e4f5359d3c6037c0a87709553cbf276405a54ffb468666b31de4d62b8422c14"
+    },
+    "abl_FULL_liver_enzymes": {
+      "file_sha256": "b13074288617c67168722c28701ac28e9256b0d339329ae797c0b14fe633fdde",
+      "thresholds_sha256": "b6b213fe1648ae2cf8587f55ba59d1ed2b1c9ad8b8b8a66e02faf879cb9c5366"
+    },
+    "abl_FULL_electrolytes": {
+      "file_sha256": "02fe932885936747f49afb48bede7921b6e77305da8480b2ab09011f093c1328",
+      "thresholds_sha256": "b35335551eac5ebcbcc1af6989c28fa996c5dd743ff1ec252a5af4ab0f950ba2"
+    },
+    "abl_FULL_hematology": {
+      "file_sha256": "fe046708006eb035785b94a323f3f397b0f8c8c22b4d669e5c881cec654cb61c",
+      "thresholds_sha256": "a69bb39da1363bf2ac3a4c4153bcba398e3dac7556b99d77965e0bc08b49d79b"
+    },
+    "abl_FULL_smoking": {
+      "file_sha256": "9ce86517dda3fb048b85fa08ab57e22a4ef28ddd8134d86ec17c3fd6fb19e05b",
+      "thresholds_sha256": "2fde5757d13607e6624a66976b54aefe15c1fc52f25b264b083ba054cba61373"
+    },
+    "abl_FULL_medical_history": {
+      "file_sha256": "038574d57b1bc0af2a38909cc2fde7d1a8b6eef0a3f44c2fb3c95c97b9b21347",
+      "thresholds_sha256": "d15af2f6a6fce69d60ff5d816a4fc2b73ac524dff96316974ce8c64af939bbcf"
+    },
+    "abl_SCREENED_demographics": {
+      "file_sha256": "019cc071d58c5d793083c191c483a3004902a67f842f76cc8e5031091aa8611c",
+      "thresholds_sha256": "bf00d60599cb1107ed2b5917e780249851e2880ea919087b02aff62712cc368e"
+    },
+    "abl_SCREENED_anthropometry": {
+      "file_sha256": "0a3146ff8bf2bc66fe2223ff4627da3a8162b67cf080fd61f681055ff78e7ea3",
+      "thresholds_sha256": "44ceb6b87c0fd3c5bf842e0203d2bbb47d542ef92d21c19c9e9cec367b23a16a"
+    },
+    "abl_SCREENED_blood_pressure": {
+      "file_sha256": "246fc4c93fd685c74a0854afe014da0c071b45d287721e892d862dc78f0f3b40",
+      "thresholds_sha256": "58f13ecf1c1fdce72b07bca3bc5692450e249d7d4247911a887aa6b9ca5be109"
+    },
+    "abl_SCREENED_lipids": {
+      "file_sha256": "dfa99091093a6d616e019cfefe3abd3c6495be05857ec64a487e65b9667373a8",
+      "thresholds_sha256": "191464a44e467e40657323b5416b90f8cc71a4da881c6454e61a707dd959aba6"
+    },
+    "abl_SCREENED_liver_enzymes": {
+      "file_sha256": "a159ad759dce446a5577ad9f336202b2f8b16dd7fe4337fbeeee7e4420061859",
+      "thresholds_sha256": "b7df954d0f269b4bd7241aed87348eab2015565e78310143ca2887b5fdcddd87"
+    },
+    "abl_SCREENED_electrolytes": {
+      "file_sha256": "81d43d1410ce16b1dd0cfec7c690132ddf9b764cc87dbe5264b6b1e5b5f3d73c",
+      "thresholds_sha256": "bce089aaeeda912656511a7fae5dac870266b6573895ba430aa8d971914ca50d"
+    },
+    "abl_SCREENED_hematology": {
+      "file_sha256": "2c65643a8b29c39e568beb914f7ecfaa0d6fa638ce426ed50c012a858b20b7aa",
+      "thresholds_sha256": "f9ff745d413021b72cab17d69b55da4254c8af6723a1fb6aec2c37a577c246b3"
+    },
+    "abl_SCREENED_smoking": {
+      "file_sha256": "bf94366931ae707102c237f17646f3b95e1bf5ac4a5a905a6402a0b6d380aadc",
+      "thresholds_sha256": "e23ca65f030ea26757773fc7da46a16cffa90bd830688fc5e6eabf36172a78e2"
+    },
+    "abl_SCREENED_medical_history": {
+      "file_sha256": "2b01878ec224f929c649bb05c805ca9a71a8d15865ef57d10e6f5b62aa8476dd",
+      "thresholds_sha256": "d058f1f59116f6805ae9c334e2d8cb6be179bc384a4bbd2fd8015688243b0709"
+    },
+    "score_FULL": {
+      "file_sha256": "2f2e105321901d69dc1abc0ee7f71cec052ff6cca70678d9a848924956d0a8b6",
+      "thresholds_sha256": "3500e8dee69165b87f0ebe9b25c66ab049ea3567d654026d02b5b0dfdb0ec169"
+    },
+    "red_FULL_top15": {
+      "file_sha256": "3ad33e221edc08c43f671c86663e2ca4cb16fa6fed3439800628cbaf7427d61e",
+      "thresholds_sha256": "0ee65e04422794cb7cdea7c97f41ae26a343d15aa721b240826355601f582efb"
+    },
+    "red_FULL_nonlab": {
+      "file_sha256": "b797afc5918c366a7f854a011e0b77391279d52b5190e05b79436a7da1ad022d",
+      "thresholds_sha256": "d9951afe8024031f0f0170263cd6a810fd4e909575eb36fbebbe7346675235e1"
+    },
+    "red_FULL_age_bmi_waist": {
+      "file_sha256": "8d3dc9a3460feb8fc3f19eeab9b33b031d1dcd611716d16b5c59149bb6691bae",
+      "thresholds_sha256": "254c3fda886d5d0ead8b735df26e5559968f7b7db00dc4b82bb79cf0edb00eee"
+    },
+    "score_SCREENED": {
+      "file_sha256": "dfa2308459dc1a11c1f62ae5b4e72e70c9194d965caaf912c079440f7337341a",
+      "thresholds_sha256": "0bc429217c6320f6060b4ae81ac619e88108fb43ce7ea0f3da357b73e24aeb99"
+    },
+    "red_SCREENED_top15": {
+      "file_sha256": "6b80daab90e6b8ad9c04c001bb3ef4aa716d7f77d46af8273d45115506ee2b5c",
+      "thresholds_sha256": "2b44c7f010798c4c89d9c1a3a2ae8ece3e69a16b78e6865cf247121bdc39f69a"
+    },
+    "red_SCREENED_nonlab": {
+      "file_sha256": "56ed3299e7f42153c8fa8bcfd3ada2945ba41658e8bef3c135bb27405e8f5e72",
+      "thresholds_sha256": "720ca2149069ebecd191d57a6d8d1d8dbe136ef7762287ca495d781e01a1ba14"
+    },
+    "red_SCREENED_age_bmi_waist": {
+      "file_sha256": "edc1b596e813441551bbda46c66c18c06b97aa314968efd0793afc116f886783",
+      "thresholds_sha256": "922529636215a2ba4e43aa1428f343a6483ab78f03a47afa746b7669a238f962"
+    },
+    "seed_FULL_123": {
+      "file_sha256": "6c0436243491cfedab5537daa854487a017126e8568f275ca43d8a7062e26855",
+      "thresholds_sha256": "f7575ccdd8d9c1b80e773e271d0d54d609bb8778b5ead39c9050966d5932f876"
+    },
+    "seed_FULL_2024": {
+      "file_sha256": "d7bf35c079e9e1fb8c09296ad57419d7fcd6246494353fadbcadadb93e0e3d96",
+      "thresholds_sha256": "163478b892dff489391009e4e22cd7f0725ec6f77eb703127800394ee6a2257d"
+    },
+    "seed_SCREENED_123": {
+      "file_sha256": "0379f8779a97fbaeb829fd62483fddb3f356a5fac64983b9c1481c6c7745ee87",
+      "thresholds_sha256": "58eb0053df227a17edf74ea9bd2735f1ea6c02e531fc84f51ecb9929da580078"
+    },
+    "seed_SCREENED_2024": {
+      "file_sha256": "c07a50368b83da9e173b185a74a883ab20c309c7c587825f77c04291d5b02474",
+      "thresholds_sha256": "708cf7219efa2459ed9af63fe2bd0b06309717204471bfa0e3bdabe5a795a08f"
+    },
+    "mice_FULL_0": {
+      "file_sha256": "43491ba6d2c5db8b78be80838b2a3def6824c3d27fb774a9c2662a32058c7be2",
+      "thresholds_sha256": "a66a43422abbe67282aa990608d98e14b444db78f6ba860580135fba1d7f11cf"
+    },
+    "mice_FULL_1": {
+      "file_sha256": "1c9d35376796f7b2a8cec751352b30d88d8928e05c30613713c4dd712869fb45",
+      "thresholds_sha256": "3c7875294cd8e952b71a4ec50f5e8e2d4a39ba1222980ade3ecf1f485de67788"
+    },
+    "mice_FULL_2": {
+      "file_sha256": "1ae2e360656f334584dea3ddf8fcc1792c946f76f2e96ec3d949a448e13eb03c",
+      "thresholds_sha256": "064cb969a660aa9df9cad77d5fef130b75a07cdb53e15fcabe505037fad93450"
+    },
+    "mice_FULL_3": {
+      "file_sha256": "a6337a08b7bbc7a2968fa79f10422b302ee35cddb185ada6ee28689107c38681",
+      "thresholds_sha256": "7a4f5aee74bcbc470043108053bf24622367ea0661f33f2021331bb1db7a8bfe"
+    },
+    "mice_FULL_4": {
+      "file_sha256": "56d32a99884ea4055c51701dfaf232dfe85b5d57a489a0e7377424d1b2c118fd",
+      "thresholds_sha256": "b98db0ee98ff46a1d7e22b84480f7f6bd73b24d2ea58b41c5046d39d96439af3"
+    },
+    "mice_SCREENED_0": {
+      "file_sha256": "c467aee93fb3c516a426cbef75ba9e17c5e37fc1f8ac1b5412a863b1dba03f45",
+      "thresholds_sha256": "c798c364159ca08cf09c6704f3eef4ff936ef86be9de0a81f7ecf05dd52307c5"
+    },
+    "mice_SCREENED_1": {
+      "file_sha256": "2a25a89068089a871fbb85199577f313c7d42998b8454ca64dbd587c5449d5ef",
+      "thresholds_sha256": "2925a58cb9715997427e888de22efefa1046f158b867a284acf58ce038ea3637"
+    },
+    "mice_SCREENED_2": {
+      "file_sha256": "437b26cc222bc75f8d95a87adc3a4f22014bd604b8f6f917a1e86718f8d3376a",
+      "thresholds_sha256": "d0d52537239e7581bbe799cc721ab9f7cb9d961eb224cfbe507ad1d93c08a3d3"
+    },
+    "mice_SCREENED_3": {
+      "file_sha256": "50dd531fe790ee6a8aeb9ae741a752e6d692383bd9ca5bcf66b1cd05fe0e305c",
+      "thresholds_sha256": "2e0be6df209930d55f34cc74cef25d19af9c1927a4ced9d287caf1bcb3ddda40"
+    },
+    "mice_SCREENED_4": {
+      "file_sha256": "5d261a3c825034904dbe26f02a6310582939ba6473be3b46e51c1d6928ca3d4f",
+      "thresholds_sha256": "18c5ab67244662abef0ab3c5b0df4fa414232b9d911b9047152754af66be5f87"
+    },
+    "dxonly": {
+      "file_sha256": "dae2a17e14492152fcc1932cac62edd1bff51cebd7727483184925d9dae142a0",
+      "thresholds_sha256": "70965fd50f4900ca93e657d29ca8edfe34be066464f7e46ead3db2ff5e2d4576"
+    }
+  },
+  "features": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "RIDRETH3",
+    "DMDEDUC2",
+    "INDFMPIR",
+    "BMXWT",
+    "BMXHT",
+    "BMXBMI",
+    "BMXWAIST",
+    "SBP_MEAN",
+    "DBP_MEAN",
+    "BPXPLS",
+    "PULSE_PRESSURE",
+    "MAP",
+    "LBXTC",
+    "HDL",
+    "TC_HDL_RATIO",
+    "LBXSATSI",
+    "LBXSASSI",
+    "LBXSGTSI",
+    "LBXSCR",
+    "LBXSUA",
+    "LBXSAL",
+    "LBXSCLSI",
+    "LBXSNASI",
+    "LBXSKSI",
+    "LBXWBCSI",
+    "LBXRBCSI",
+    "LBXHGB",
+    "LBXHCT",
+    "LBXPLTSI",
+    "LBXLYPCT",
+    "LBXRDW",
+    "SMQ020",
+    "MCQ160F",
+    "MCQ160B",
+    "MCQ160C",
+    "MCQ160D",
+    "WAIST_BMI_RATIO",
+    "OBESE",
+    "ABD_OBESITY",
+    "HYPERTENSION"
+  ],
+  "features_sha256": "6ff1cfcb6b8f8ef590fef6224ccb836a207a97d5a14584b81621eb4c86e96f16",
+  "config": {
+    "OUT_DIR": "/kaggle/working/NHANES42_RUN",
+    "SMOKE": false,
+    "DEVICE": "auto",
+    "N_JOBS": 4,
+    "MAX_HOURS": 10.5,
+    "SEED": 42,
+    "SPLIT_SEED": 42,
+    "TUNE_SEED": 42,
+    "TUNE_CV_SEED": 1042,
+    "EXTRA_SEEDS": [
+      123,
+      2024
+    ],
+    "CV_FOLDS": 5,
+    "OUTER_FOLDS": 5,
+    "TRIALS": {
+      "LGBM": 20,
+      "XGB": 20,
+      "RF": 20,
+      "GBM": 20,
+      "SVM": 20,
+      "FT": 20,
+      "LR_unweighted": 20,
+      "LR_balanced": 20
+    },
+    "TEMPORAL_TRIALS": 8,
+    "NESTED_MODE": "light",
+    "FT_EPOCHS_TUNE": 30,
+    "FT_PATIENCE_TUNE": 6,
+    "FT_EPOCHS_FINAL": 100,
+    "FT_PATIENCE_FINAL": 15,
+    "MICE_M": 5,
+    "PERM_REPEATS": 5,
+    "N_BOOT": 1000,
+    "N_BOOT_CAL": 300,
+    "N_SURVEY_REP": 1000,
+    "LATENCY_REPEATS": 10,
+    "DXONLY_RETUNE": false,
+    "DATA_SHA": "4aebd34c13c0c83e0d45d6b3afde5f2295e46fd1b5a767b0c8a7fdcc211c047a",
+    "CODE_SHA": "2ccbf3ee37c015409fe61aa6d4020a5757396b91c82bb19bd682bc4cabe56ecf"
+  },
+  "statement": "Cycle L was not read by this run before this lock was written. The predictor set was designated before this run but after earlier cycle-L results had been inspected; cycle L is therefore not an untouched hold-out."
+}

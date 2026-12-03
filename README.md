@@ -1,0 +1,44 @@
+# Temporal evaluation of machine-learning classifiers for HbA1c-defined diabetes in NHANES
+
+Code, derived analysis files and results for the manuscript on classifying HbA1c-defined diabetes (HbA1c ≥6.5%) from 42 non-glycemic predictors. Models were developed on NHANES 2011–2018 (cycles G–J) and evaluated, after locking, on NHANES August 2021–August 2023 (cycle L).
+
+## Repository structure
+
+| Path | Contents |
+|---|---|
+| `notebooks/00_data_preparation.ipynb` | Data-preparation notebook (version 11): reads the NHANES XPT files, builds the cohorts and outcomes, and writes the analysis files |
+| `notebooks/01_train.ipynb` | Notebook 1 of 2: development on cycles G–J (tuning, calibration, stacking, threshold selection) |
+| `notebooks/02_evaluate.ipynb` | Notebook 2 of 2: remaining development work, the pre-evaluation lock, evaluation on cycle L after the lock is verified, survey-weighted and sensitivity analyses, figures |
+| `src/` | Python modules written by the notebooks (`nh_engine.py`, `nh_models.py`, `nh_phaseA.py`, `nh_phaseB.py`) |
+| `data/` | Analysis files: `NHANES_TRAIN_GtoJ_RAW.csv`, `NHANES_VAL_L_RAW.csv` (missing predictor values preserved) and `C04_full_survey_frame.csv` (cycle-L survey design frame) |
+| `results/tables/` | All result tables reported in the manuscript and supplement |
+| `results/predictions/` | SEQN-linked predicted probabilities for every model |
+| `results/audit/` | `PRE_CYCLE_L_LOCK.json` (SHA-256 hashes of every fitted model and threshold, written before cycle L was loaded), execution log, run configuration, environment and file checksums |
+| `results/RUN_NOTES.md` | Notes on the scope and limitations of the run |
+| `figures/` | Manuscript and supplementary figures |
+| `scripts/` | `make_figures.py` (figures from the result tables) and `make_diagrams.py` |
+
+## Data
+
+NHANES public-use data are available from the CDC National Center for Health Statistics (https://wwwn.cdc.gov/nchs/nhanes/). The files in `data/` are derived from those data and contain no directly identifiable information.
+
+## Reproducing the analysis
+
+The notebooks were run on Kaggle with an NVIDIA Tesla T4 GPU. The software versions are recorded in `results/audit/environment.json`, and the seeds and settings are in `results/audit/run_config.json`.
+
+1. Run `notebooks/00_data_preparation.ipynb` on the NHANES XPT files, or use the files in `data/`.
+2. Run `notebooks/01_train.ipynb` for the development work on cycles G–J.
+3. Run `notebooks/02_evaluate.ipynb`. It completes development, writes and verifies the lock file, and only then loads cycle L.
+4. Optionally, run `python scripts/make_figures.py <run_dir> <out_dir>` to redraw the figures from the tables.
+
+Edit the input paths at the top of each notebook to point to your copy of the data.
+
+Fitted model files (about 316 MB) are not included because of their size. Their SHA-256 hashes are listed in `results/audit/PRE_CYCLE_L_LOCK.json`.
+
+## Notes
+
+Cycle L had been evaluated in earlier exploratory analyses of these data. In this run, every model and threshold was fitted and locked before cycle L was loaded. See `results/RUN_NOTES.md` and the manuscript (Section 3.2).
+
+## Citation
+
+Manuscript under review. Citation details will be added on publication.

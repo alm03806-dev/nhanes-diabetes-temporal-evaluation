@@ -1,0 +1,69 @@
+[  0.01 h] PHASE A step: core
+[  0.01 h] experiment main_FULL: dev=17423 thr=4052 predictors=all 42
+[  0.02 h] experiment main_SCREENED: dev=14182 thr=3707 predictors=all 42
+[  0.03 h] PHASE A step: nested
+[  0.90 h] PHASE A step: nonnested
+[  0.93 h] PHASE A step: ablations
+[  0.93 h] experiment abl_FULL_demographics: dev=17423 thr=4052 predictors=42 minus 5 (group ablation)
+[  0.93 h] experiment abl_FULL_anthropometry: dev=17423 thr=4052 predictors=42 minus 7 (group ablation)
+[  0.93 h] experiment abl_FULL_blood_pressure: dev=17423 thr=4052 predictors=42 minus 6 (group ablation)
+[  0.93 h] experiment abl_FULL_lipids: dev=17423 thr=4052 predictors=42 minus 3 (group ablation)
+[  0.93 h] experiment abl_FULL_liver_enzymes: dev=17423 thr=4052 predictors=42 minus 3 (group ablation)
+[  0.93 h] experiment abl_FULL_electrolytes: dev=17423 thr=4052 predictors=42 minus 3 (group ablation)
+[  0.93 h] experiment abl_FULL_hematology: dev=17423 thr=4052 predictors=42 minus 7 (group ablation)
+[  0.93 h] experiment abl_FULL_smoking: dev=17423 thr=4052 predictors=42 minus 1 (group ablation)
+[  0.93 h] experiment abl_FULL_medical_history: dev=17423 thr=4052 predictors=42 minus 4 (group ablation)
+[  0.93 h] experiment abl_SCREENED_demographics: dev=14182 thr=3707 predictors=42 minus 5 (group ablation)
+[  0.93 h] experiment abl_SCREENED_anthropometry: dev=14182 thr=3707 predictors=42 minus 7 (group ablation)
+[  0.93 h] experiment abl_SCREENED_blood_pressure: dev=14182 thr=3707 predictors=42 minus 6 (group ablation)
+[  0.93 h] experiment abl_SCREENED_lipids: dev=14182 thr=3707 predictors=42 minus 3 (group ablation)
+[  0.93 h] experiment abl_SCREENED_liver_enzymes: dev=14182 thr=3707 predictors=42 minus 3 (group ablation)
+[  0.93 h] experiment abl_SCREENED_electrolytes: dev=14182 thr=3707 predictors=42 minus 3 (group ablation)
+[  0.93 h] experiment abl_SCREENED_hematology: dev=14182 thr=3707 predictors=42 minus 7 (group ablation)
+[  0.93 h] experiment abl_SCREENED_smoking: dev=14182 thr=3707 predictors=42 minus 1 (group ablation)
+[  0.93 h] experiment abl_SCREENED_medical_history: dev=14182 thr=3707 predictors=42 minus 4 (group ablation)
+[  0.93 h] PHASE A step: shap
+[  0.96 h] PHASE A step: reduced
+[  0.96 h] experiment red_FULL_top15: dev=17423 thr=4052 predictors=subset of size 15
+[  0.96 h] experiment red_FULL_nonlab: dev=17423 thr=4052 predictors=subset of size 23
+[  0.96 h] experiment red_FULL_age_bmi_waist: dev=17423 thr=4052 predictors=subset of size 3
+[  0.96 h] experiment red_SCREENED_top15: dev=14182 thr=3707 predictors=subset of size 15
+[  0.96 h] experiment red_SCREENED_nonlab: dev=14182 thr=3707 predictors=subset of size 23
+[  0.96 h] experiment red_SCREENED_age_bmi_waist: dev=14182 thr=3707 predictors=subset of size 3
+[  0.96 h] PHASE A step: seeds
+[  0.96 h] experiment seed_FULL_123: dev=17423 thr=4052 predictors=all 42
+[  1.29 h] experiment seed_FULL_2024: dev=17423 thr=4052 predictors=all 42
+[  1.62 h] experiment seed_SCREENED_123: dev=14182 thr=3707 predictors=all 42
+[  1.99 h] experiment seed_SCREENED_2024: dev=14182 thr=3707 predictors=all 42
+[  2.35 h] PHASE A step: mice
+[  2.35 h] experiment mice_FULL_0: dev=17423 thr=4052 predictors=all 42
+[  2.35 h] experiment mice_FULL_1: dev=17423 thr=4052 predictors=all 42
+[  2.36 h] experiment mice_FULL_2: dev=17423 thr=4052 predictors=all 42
+[  2.36 h] experiment mice_FULL_3: dev=17423 thr=4052 predictors=all 42
+[  2.37 h] experiment mice_FULL_4: dev=17423 thr=4052 predictors=all 42
+[  2.37 h] experiment mice_SCREENED_0: dev=14182 thr=3707 predictors=all 42
+[  2.38 h] experiment mice_SCREENED_1: dev=14182 thr=3707 predictors=all 42
+[  2.38 h] experiment mice_SCREENED_2: dev=14182 thr=3707 predictors=all 42
+[  2.38 h] experiment mice_SCREENED_3: dev=14182 thr=3707 predictors=all 42
+[  2.39 h] experiment mice_SCREENED_4: dev=14182 thr=3707 predictors=all 42
+[  2.39 h] PHASE A step: dxonly
+[  2.39 h] experiment dxonly: dev=14390 thr=3600 predictors=all 42
+[  2.64 h] PHASE A step: temporal
+[  2.64 h] experiment time_FULL_G_to_H: dev=4166 thr=1085 predictors=all 42
+[  2.99 h] experiment time_FULL_GH_to_I: dev=8786 thr=2094 predictors=all 42
+[  3.74 h] experiment time_FULL_GHI_to_J: dev=13038 thr=3223 predictors=all 42
+[  4.91 h] experiment time_SCREENED_G_to_H: dev=3648 thr=833 predictors=all 42
+[  5.24 h] experiment time_SCREENED_GH_to_I: dev=7409 thr=1833 predictors=all 42
+[  5.78 h] experiment time_SCREENED_GHI_to_J: dev=10662 thr=3020 predictors=all 42
+[  6.70 h] LOCK written: 43 frozen model bundles (a count of fitted pipelines)
+[  6.71 h] lock verified; opening cycle L now
+[  6.74 h] PHASE B step: performance
+[  6.78 h] PHASE B step: survey_tables
+[  6.81 h] PHASE B step: decision
+[  6.82 h] PHASE B step: subgroups
+[  6.89 h] PHASE B step: outcome_definitions
+[  6.89 h] PHASE B step: ensemble_and_ablations
+[  6.95 h] PHASE B step: sensitivity
+[  6.95 h] PHASE B step: missingness_and_selection
+[  6.96 h] PHASE B step: shift_and_sample_size
+[  6.96 h] PHASE B step: latency
