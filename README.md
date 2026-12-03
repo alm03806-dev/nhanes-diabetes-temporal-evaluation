@@ -26,7 +26,7 @@ NHANES public-use data are available from the CDC National Center for Health Sta
 
 The notebooks were run on Kaggle with an NVIDIA Tesla T4 GPU. The software versions are recorded in `results/audit/environment.json`, and the seeds and settings are in `results/audit/run_config.json`.
 
-1. Run `notebooks/00_data_preparation.ipynb` on the NHANES XPT files, or use the files in `data/`.
+1. Run `notebooks/00_data_preparation.ipynb` on the NHANES XPT files to create `NHANES_TRAIN_GtoJ_RAW.csv` and `NHANES_VAL_L_RAW.csv`, or use the copies in `data/`. The cycle-L survey design frame `C04_full_survey_frame.csv`, which notebook 2 reads, is not written by this notebook and is provided in `data/`.
 2. Run `notebooks/01_train.ipynb` for the development work on cycles G–J.
 3. Run `notebooks/02_evaluate.ipynb`. It completes development, writes and verifies the lock file, and only then loads cycle L.
 4. Optionally, run `python scripts/make_figures.py <run_dir> <out_dir>` to redraw the figures from the tables.
