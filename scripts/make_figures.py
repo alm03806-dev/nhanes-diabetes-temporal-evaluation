@@ -97,34 +97,36 @@ for ax, pop, tag in zip(axs, ["FULL", "SCREENED"], "ab"):
                     color="white" if dark else INK2)
     ax.set_xticks([0, 1], ["Predicted positive", "Predicted negative"]); ax.set_yticks([0, 1], ["HbA1c ≥6.5%", "HbA1c <6.5%"])
     ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
-    ax.set_title(f"{POP[pop]}: threshold {o.threshold:.4f}\nSensitivity {o.sensitivity:.3f} · Specificity {o.specificity:.3f} · PPV {o.PPV:.3f}",
-                 fontsize=8)
+    ax.set_title(f"{POP[pop]} (threshold {o.threshold:.4f})", fontsize=8.5)
     panel_tag(ax, tag)
 fig.tight_layout(); save(fig, "Fig4_confusion")
 
 # ---------------------------------------------------------------- Fig 5: calibration
 bins = T("T06b_reliability_bins.csv"); cal = T("T06_calibration.csv").set_index(["population", "model"])
-fig = plt.figure(figsize=(7.0, 4.0)); gs = fig.add_gridspec(2, 2, height_ratios=[3.2, 1], hspace=0.08)
+fig = plt.figure(figsize=(7.0, 4.0)); gs = fig.add_gridspec(2, 2, height_ratios=[3.2, 1], hspace=0.22)
 for c, pop in enumerate(["FULL", "SCREENED"]):
     ax = fig.add_subplot(gs[0, c]); axh = fig.add_subplot(gs[1, c], sharex=ax)
-    lim = 1.0 if pop == "FULL" else 0.4
+    lim = 1.0 if pop == "FULL" else 0.5  # 0.5 keeps the single LightGBM bin near 0.43 in view
     ax.plot([0, lim], [0, lim], color=INK2, lw=0.6, ls=(0, (2, 2)))
-    for m, col, mk in (("STACK", C1, "o"), ("LGBM", C2, "s")):
+    top = 0
+    for m, col, mk, ls, mfc in (("LGBM", C2, "s", "--", "white"), ("STACK", C1, "o", "-", C1)):
         b = bins[(bins.population == pop) & (bins.model == m) & (bins.n > 0)]
         k = b.obs_rate * b.n; z = 1.96; n = b.n
         ctr = (k + z * z / 2) / (n + z * z); hw = z * np.sqrt(k * (n - k) / n + z * z / 4) / (n + z * z)
-        off = -0.004 * lim if m == "STACK" else 0.004 * lim
-        ax.errorbar(b.mean_pred + off, b.obs_rate, yerr=[b.obs_rate - (ctr - hw), (ctr + hw) - b.obs_rate], fmt=mk + "-",
-                    color=col, ms=4.5, lw=1.2, elinewidth=0.8, capsize=0, mec="white", mew=0.6,
-                    label=f"{NAME[m]} (ECE {cal.loc[(pop, m)].ece10:.4f})")
+        off = -0.012 * lim if m == "STACK" else 0.012 * lim  # dodge so the two models' points and CIs do not overlap
+        top = max(top, float((ctr + hw).max()))
+        ax.errorbar(b.mean_pred + off, b.obs_rate, yerr=[b.obs_rate - (ctr - hw), (ctr + hw) - b.obs_rate], fmt=mk,
+                    ls=ls, color=col, ms=4, lw=1.1, elinewidth=0.7, capsize=1.5, capthick=0.7, mfc=mfc, mec=col, mew=0.9,
+                    zorder=3 if m == "STACK" else 2, label=f"{'Stack' if m == 'STACK' else NAME[m]} (ECE {cal.loc[(pop, m)].ece10:.4f})")
         if m == "STACK":
             axh.bar(b.mean_pred, b.n, width=0.06 * lim, color=C1, alpha=0.85)
             for x_, n_ in zip(b.mean_pred, b.n):
-                axh.text(x_, n_, f"{int(n_):,}", ha="center", va="bottom", fontsize=6.5, color=INK2)
-    ax.set(xlim=(0, lim), ylim=(0, lim if pop == "FULL" else 0.75), ylabel="Observed proportion")
+                axh.text(x_, n_ * 1.15, f"{int(n_):,}", ha="center", va="bottom", fontsize=6.5, color=INK2)
+    ax.set(xlim=(-0.04 * lim, lim), ylim=(0, min(1.0, top + 0.03)), ylabel="Observed proportion")
     ax.set_title(f"{POP[pop]} (stack O/E {cal.loc[(pop, 'STACK')].O_E:.2f})"); grid(ax)
-    ax.legend(loc="upper left"); plt.setp(ax.get_xticklabels(), visible=False)
-    axh.set_yscale("log"); axh.set_ylim(1, 1.5e5); axh.set_ylabel("n (stack)"); axh.set_xlabel("Mean predicted probability")
+    h, l = ax.get_legend_handles_labels(); ax.legend(h[::-1], l[::-1], loc="upper left")
+    plt.setp(ax.get_xticklabels(), visible=False)
+    axh.set_yscale("log"); axh.set_ylim(1, 5e5); axh.set_ylabel("n (stack)"); axh.set_xlabel("Mean predicted probability")
     grid(axh, "y"); panel_tag(ax, "ab"[c])
 fig.text(0.01, -0.02, "Ten equal-width bins; vertical bars are Wilson 95% CIs for the observed proportion; empty bins omitted.",
          fontsize=7, color=INK2)

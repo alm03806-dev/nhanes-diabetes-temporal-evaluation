@@ -15,8 +15,31 @@ Code, derived analysis files and results for the manuscript on classifying HbA1c
 | `results/predictions/` | SEQN-linked predicted probabilities for every model |
 | `results/audit/` | `PRE_CYCLE_L_LOCK.json` (SHA-256 hashes of every fitted model and threshold, written before cycle L was loaded), execution log, run configuration, environment and file checksums |
 | `results/RUN_NOTES.md` | Notes on the scope and limitations of the run |
-| `figures/` | Manuscript and supplementary figures |
+| `figures/` | Manuscript and supplementary figures (file names are mapped to the manuscript numbering below) |
 | `scripts/` | `make_figures.py` (figures from the result tables) and `make_diagrams.py` |
+
+## Figure files
+
+The figure files keep the names written by `scripts/make_figures.py`. Their numbers in the manuscript are:
+
+| File | Manuscript |
+|---|---|
+| `Fig1_flow_final.png` | Figure 1 |
+| `Fig2_workflow_final.png` | Figure 2 |
+| `Fig3_ROC_PR.png` to `Fig8_component_ablation.png` | Figures 3 to 8 |
+| `FigS11_paired_differences.png` | Supplementary Figure S1 |
+| `FigS4_decision_curve.png` | Supplementary Figure S2 |
+| `FigS5_decision_curve_weighted.png` | Supplementary Figure S3 |
+| `FigS6_referral.png` | Supplementary Figure S4 |
+| `FigS3_group_ablation.png` | Supplementary Figure S5 |
+| `FigS1_SHAP.png` | Supplementary Figure S6 |
+| `FigS2_permutation.png` | Supplementary Figure S7 |
+| `FigS7_seeds.png` | Supplementary Figure S8 |
+| `FigS8_forward.png` | Supplementary Figure S9 |
+| `FigS9_missingness.png` | Supplementary Figure S10 |
+| `FigS10_distribution_shift.png` | Supplementary Figure S11 |
+
+The result tables in `results/tables/` keep the numbering of the analysis run (T01 to T30); each Supplementary Table caption describes its content.
 
 ## Data
 
@@ -37,7 +60,7 @@ Fitted model files (about 316 MB) are not included because of their size. Their 
 
 ## Notes
 
-Cycle L had been evaluated in earlier exploratory analyses of these data. In this run, every model and threshold was fitted and locked before cycle L was loaded. See `results/RUN_NOTES.md` and the manuscript (Section 3.2).
+Cycle L had been evaluated in earlier exploratory analyses of these data. In this run, every model and threshold was fitted and locked before cycle L was loaded. See `results/RUN_NOTES.md` and the manuscript (Sections 3.2, 3.4 and 5.7).
 
 ## Citation
 
