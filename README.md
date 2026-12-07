@@ -17,6 +17,7 @@ Code, derived analysis files and results for the manuscript on classifying HbA1c
 | `results/RUN_NOTES.md` | Notes on the scope and limitations of the run |
 | `figures/` | Manuscript and supplementary figures (file names are mapped to the manuscript numbering below) |
 | `scripts/` | `make_figures.py` (figures from the result tables) and `make_diagrams.py` |
+| `extra_analysis/` | Post hoc analysis added during revision: the full-cohort stack and LightGBM scored in the screened cycle-L participants at their locked full-cohort spec90 thresholds (`full_model_in_screened.py` and its output `.csv`; manuscript Section 2.9.1) |
 
 ## Figure files
 
@@ -53,6 +54,7 @@ The notebooks were run on Kaggle with an NVIDIA Tesla T4 GPU. The software versi
 2. Run `notebooks/01_train.ipynb` for the development work on cycles G–J.
 3. Run `notebooks/02_evaluate.ipynb`. It completes development, writes and verifies the lock file, and only then loads cycle L.
 4. Optionally, run `python scripts/make_figures.py <run_dir> <out_dir>` to redraw the figures from the tables.
+5. Optionally, run `python extra_analysis/full_model_in_screened.py results extra_analysis/full_model_in_screened.csv` for the post hoc analysis. It reads only the archived cycle-L predictions and the locked thresholds; nothing is refitted.
 
 Edit the input paths at the top of each notebook to point to your copy of the data.
 
@@ -60,7 +62,7 @@ Fitted model files (about 316 MB) are not included because of their size. Their 
 
 ## Notes
 
-Cycle L had been evaluated in earlier exploratory analyses of these data. In this run, every model and threshold was fitted and locked before cycle L was loaded. See `results/RUN_NOTES.md` and the manuscript (Sections 3.2, 3.4 and 5.7).
+Cycle L had been evaluated in earlier exploratory analyses of these data. In this run, every model and threshold was fitted and locked before cycle L was loaded. See `results/RUN_NOTES.md` and the manuscript (Sections 2.2, 2.4 and 4.7).
 
 ## Citation
 
