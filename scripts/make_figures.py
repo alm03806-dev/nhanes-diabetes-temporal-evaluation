@@ -87,14 +87,11 @@ for ax, pop, tag in zip(axs, ["FULL", "SCREENED"], "ab"):
     rowp = M / M.sum(1, keepdims=True)
     cmap = matplotlib.colors.LinearSegmentedColormap.from_list("b", ["#eef5fd", "#1c5fa8"])
     ax.imshow(rowp, cmap=cmap, vmin=0, vmax=1)
-    lab = [["True positive", "False negative"], ["False positive", "True negative"]]
     for i in range(2):
         for j in range(2):
             dark = rowp[i, j] > 0.55
-            ax.text(j, i - 0.12, f"{int(M[i, j]):,}", ha="center", va="center", fontsize=12, fontweight="bold",
+            ax.text(j, i, f"{int(M[i, j]):,}", ha="center", va="center", fontsize=13, fontweight="bold",
                     color="white" if dark else INK)
-            ax.text(j, i + 0.2, f"{lab[i][j]}\n{100 * rowp[i, j]:.1f}% of row", ha="center", va="center", fontsize=7,
-                    color="white" if dark else INK2)
     ax.set_xticks([0, 1], ["Predicted positive", "Predicted negative"]); ax.set_yticks([0, 1], ["HbA1c ≥6.5%", "HbA1c <6.5%"])
     ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
     ax.set_title(f"{POP[pop]} (threshold {o.threshold:.4f})", fontsize=8.5)
