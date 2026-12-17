@@ -194,7 +194,7 @@ Source: KNHANES IX (2022–2024) raw-data user guidebook, pages as cited. Availa
 
 ### Appendix B: locked artefacts
 
-Models locked on 17 December 2026 by `train_lock.py` (seed 2026), before any KNHANES data were downloaded. Files are in `pathB_external/locked/`.
+Models locked on 17 December 2026 by `train_lock.py` (seed 2026), before any KNHANES data were downloaded. Files are in `preregistration_knhanes/locked/` of the public repository. Hashes are of the files as stored in git (LF line endings).
 
 | File | SHA-256 |
 |---|---|
@@ -204,7 +204,7 @@ Models locked on 17 December 2026 by `train_lock.py` (seed 2026), before any KNH
 | `locked_SCREENED.joblib` | `3c773a11e056b8aaa6217ddc243992be538dd6a1ab3ec5b5563198f7c7edb8fc` |
 | `locked_SCREENED.json` | `5dac5e1d2d3e7c3ffca36f5320fdf6732cbc39dbe922ea74b1a3f94cb325fa08` |
 | `train_lock.py` | `2d327fc9da054558204000004570fb1b9a90b5cc4f065723c0205aba52f71ee5` |
-| `validate_knhanes.py` | `3215b0a72bcc3296b2f3e9147ac38c1e21ca5ca605bc718659357d020a14d9d5` |
+| `validate_knhanes.py` | `096f01eff31a2b042775adc990915de9bf379bfd21c60d821075b868a81c0611` |
 | `make_dryrun_from_nhanesL.py` | `3fe7cb093c0f92038ac911e6ba922a5a6252bd92296f6b1f1e361ef9fda471ea` |
 
 Development out-of-fold performance (grouped 5-fold CV; screened: n = 21,500, 595 events; full: n = 26,143, 3,362 events):
