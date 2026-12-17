@@ -16,7 +16,6 @@
 1. **Primary.** Estimate how efficiently a classifier developed in NHANES selects adults for HbA1c testing in KNHANES, compared with guideline criteria. The classifier uses routine examination and laboratory results.
 2. **Secondary.**
    - Discrimination, calibration and clinical utility in KNHANES.
-   - Performance in the reverse direction: developed in KNHANES, validated in NHANES.
    - Distribution of missed cases by age group and sex.
    - Cost per case found.
 
@@ -36,9 +35,7 @@ HbA1c ≥6.5% (48 mmol/mol) on a single measurement. Glucose is not used in the 
 
 ## 4. Predictors
 
-The predictors are the variables available with equivalent definitions in both surveys. The final list is fixed from the codebooks and recorded in Appendix A before registration.
-
-The final list is fixed in Appendix A: 32 predictors (31 of the 42 NHANES predictors, with stroke kept and coronary items combined, plus household income quartile in place of the income-to-poverty ratio).
+The predictors are the variables available with equivalent definitions in both surveys. The final list is fixed in Appendix A: 32 predictors (31 of the 42 NHANES predictors, with stroke kept and coronary items combined, plus household income quartile in place of the income-to-poverty ratio).
 
 | Group | Predictors |
 |---|---|
@@ -56,7 +53,7 @@ The final list is fixed in Appendix A: 32 predictors (31 of the 42 NHANES predic
 - glucose and any diabetes-related item;
 - any variable defined differently in the two surveys.
 
-**Laboratory harmonization.** Units are converted to SI. No cross-survey calibration of laboratory values is applied in the primary analysis. Any difference in laboratory method is part of the transportability being tested.
+**Laboratory harmonization.** Both surveys report these measurements in the same units (mg/dL, IU/L, 10³/µL, 10⁶/µL, g/dL, %), so no unit conversion is needed. No cross-survey calibration of laboratory values is applied in the primary analysis. Any difference in laboratory method is part of the transportability being tested.
 
 ## 5. Models (fixed before validation)
 
@@ -119,15 +116,15 @@ The final list is fixed in Appendix A: 32 predictors (31 of the 42 NHANES predic
 ## 8. Statistical analysis
 
 - **Unweighted estimates are primary**, because they describe performance in the participants tested.
-- Survey-weighted estimates use the survey's own replicate or Taylor-series design and are reported alongside.
+- Survey-weighted estimates use the examination weights, with intervals from the same PSU cluster bootstrap within year, and are reported alongside.
 - **Confidence intervals** come from 2,000 bootstrap resamples, stratified by survey year and paired across strategies. The resamples are cluster bootstrap by PSU where PSU is released, and participant bootstrap otherwise.
 - No hypothesis tests are used for model selection. Only the estimates in Section 7 are reported.
-- **Reverse direction (secondary).** The same specification is fitted in KNHANES and validated on NHANES cycle L. It is reported as secondary because cycle L was used earlier.
+- **Reverse direction (exploratory).** The same specification is fitted in KNHANES and validated on NHANES cycle L. Its code is not part of the locked bundle, cycle L was used earlier, and it is reported as exploratory.
 
 ## 9. Sample size
 
 - External validation should have at least 100 events, preferably 200 or more, for precise calibration (Riley et al., BMJ 2024; Collins et al., Stat Med 2016).
-- KNHANES years are pooled until the screened population contains **≥200 participants with HbA1c ≥6.5%**.
+- KNHANES years are pooled, starting from the most recent, until the screened population contains **≥200 participants with HbA1c ≥6.5%**.
 - The pooling rule is fixed now: start from the most recent year and add earlier years, never beyond 2016 (because uric acid is available from 2016).
 - Only the count of events is examined to apply this rule, not their relation to predictors. This count is checked by a script that prints only N and the event count. The script output is archived.
 
