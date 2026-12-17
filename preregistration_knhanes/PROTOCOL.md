@@ -198,11 +198,11 @@ Models locked on 17 December 2026 by `train_lock.py` (seed 2026), before any KNH
 
 | File | SHA-256 |
 |---|---|
-| `development_oof_summary.csv` | `77a3f153dbc8e4384941359f92d4b25943afd9942faf0a541f3d9b076ba4ae69` |
+| `development_oof_summary.csv` | `50700556e6f180f6727d625afdcb20c4f86fe8b939185f843fd40a6efb5a9868` |
 | `locked_FULL.joblib` | `ac027ca7c54d6a34a8cefc8cbbf093bebdd97a08bd922385c455835cb46c7200` |
-| `locked_FULL.json` | `bafe2030914c385b2173bdcd1bbd0ac1f035f9a9e204addb64478ade493f9d27` |
+| `locked_FULL.json` | `7c79b55d42c6625375c19282c1a4afd87009fccc0b05c984ff496c355bca4b2e` |
 | `locked_SCREENED.joblib` | `3c773a11e056b8aaa6217ddc243992be538dd6a1ab3ec5b5563198f7c7edb8fc` |
-| `locked_SCREENED.json` | `5dac5e1d2d3e7c3ffca36f5320fdf6732cbc39dbe922ea74b1a3f94cb325fa08` |
+| `locked_SCREENED.json` | `6adba66809505c1e999091cb9348078cc9824f35943c47870bef28028e76f0ce` |
 | `train_lock.py` | `2d327fc9da054558204000004570fb1b9a90b5cc4f065723c0205aba52f71ee5` |
 | `validate_knhanes.py` | `096f01eff31a2b042775adc990915de9bf379bfd21c60d821075b868a81c0611` |
 | `make_dryrun_from_nhanesL.py` | `3fe7cb093c0f92038ac911e6ba922a5a6252bd92296f6b1f1e361ef9fda471ea` |
