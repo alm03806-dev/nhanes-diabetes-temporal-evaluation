@@ -1,0 +1,121 @@
+{
+ "population": "FULL",
+ "features": [
+  "RIDAGEYR",
+  "BMXWT",
+  "BMXHT",
+  "BMXBMI",
+  "BMXWAIST",
+  "SBP_MEAN",
+  "DBP_MEAN",
+  "BPXPLS",
+  "LBXTC",
+  "HDL",
+  "LBXSATSI",
+  "LBXSASSI",
+  "LBXSCR",
+  "LBXSUA",
+  "LBXWBCSI",
+  "LBXRBCSI",
+  "LBXHGB",
+  "LBXHCT",
+  "LBXPLTSI",
+  "INC_Q",
+  "MALE",
+  "COLLEGE",
+  "SMOKE_EVER",
+  "STROKE",
+  "IHD",
+  "PULSE_PRESSURE",
+  "MAP",
+  "WAIST_BMI_RATIO",
+  "TC_HDL_RATIO",
+  "OBESE",
+  "ABD_OBESITY",
+  "HYPERTENSION"
+ ],
+ "const": {
+  "median": {
+   "RIDAGEYR": 52.0,
+   "BMXWT": 78.8,
+   "BMXHT": 166.5,
+   "BMXBMI": 28.2,
+   "BMXWAIST": 98.5,
+   "SBP_MEAN": 122.0,
+   "DBP_MEAN": 72.0,
+   "BPXPLS": 70.0,
+   "LBXTC": 187.0,
+   "HDL": 51.0,
+   "LBXSATSI": 19.0,
+   "LBXSASSI": 22.0,
+   "LBXSCR": 0.85,
+   "LBXSUA": 5.3,
+   "LBXWBCSI": 6.9,
+   "LBXRBCSI": 4.65,
+   "LBXHGB": 14.0,
+   "LBXHCT": 41.4,
+   "LBXPLTSI": 235.0,
+   "INC_Q": 3.0
+  },
+  "mode": {
+   "MALE": 0.0,
+   "COLLEGE": 1.0,
+   "SMOKE_EVER": 0.0,
+   "STROKE": 0.0,
+   "IHD": 0.0
+  },
+  "knots": {
+   "RIDAGEYR": [
+    26.0,
+    52.0,
+    75.0
+   ],
+   "BMXBMI": [
+    21.7,
+    28.2,
+    38.6
+   ],
+   "BMXWAIST": [
+    80.1,
+    98.5,
+    121.2
+   ]
+  }
+ },
+ "LR_C": 1.0,
+ "LR15_features": [
+  "RIDAGEYR",
+  "BMXBMI",
+  "WAIST_BMI_RATIO",
+  "HDL",
+  "LBXRBCSI",
+  "BPXPLS",
+  "BMXWAIST",
+  "LBXSUA",
+  "LBXSATSI",
+  "BMXWT",
+  "BMXHT",
+  "LBXTC",
+  "LBXHGB",
+  "LBXHCT",
+  "LBXWBCSI"
+ ],
+ "LR15_C": 0.01,
+ "LGBM_params": {
+  "n_estimators": 277,
+  "learning_rate": 0.02918662508805562,
+  "num_leaves": 15,
+  "min_child_samples": 125,
+  "subsample": 0.8969936846692961,
+  "subsample_freq": 1,
+  "colsample_bytree": 0.6678485418057258,
+  "reg_lambda": 0.01065692658582041,
+  "random_state": 2026,
+  "verbose": -1
+ },
+ "thresholds": {
+  "LR_RCS": 0.24498507972050915,
+  "LR15": 0.22479580530621515,
+  "LGBM": 0.27256550314598427
+ }
+}
